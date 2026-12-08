@@ -5,6 +5,9 @@
 			"guid": "00000000000000000000000000000000",
 			"description": "Default Uncontrolled Changelist",
 			"files": [
+				"D:/tsis/Spyro-Proyect/SpyroProyect/Content/BPs/Bp_Fireball.uasset",
+				"D:/tsis/Spyro-Proyect/SpyroProyect/Content/ThirdPerson/Blueprints/BP_ThirdPersonCharacter.uasset",
+				"D:/tsis/Spyro-Proyect/SpyroProyect/Content/ThirdPerson/Blueprints/BP_Ninja.uasset",
 				"C:/Users/Nicolas/Documents/GitHub/Spyro-Proyect/SpyroProyect/Content/Map_Menu.umap",
 				"C:/Users/Nicolas/Documents/GitHub/Spyro-Proyect/SpyroProyect/Content/Proyect/BPs/BP_Lava.uasset",
 				"C:/Users/Nicolas/Documents/GitHub/Spyro-Proyect/SpyroProyect/Content/Proyect/Materials/M_Lava.uasset",
